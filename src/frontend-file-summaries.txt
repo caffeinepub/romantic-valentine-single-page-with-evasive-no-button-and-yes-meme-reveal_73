@@ -1,0 +1,6 @@
+{
+  "frontend/src/App.tsx": "Main Valentine's Day single-page application with evasive \"No\" button behavior on the initial prompt; after clicking \"Yes\", displays a romantic success view with the meme image, \"Good choice\" heading, and additional \"I love you\" and \"Sorry for wishing you late\" messages in a scrollable, safe-area-aware layout optimized for iPhone/iPad.",
+  "frontend/src/index.css": "Global styles with romantic pink OKLCH color palette, iOS Safari viewport height fixes (dvh, -webkit-fill-available), safe-area inset utilities, touch interaction hardening (touch-action, user-select), custom animations for the Valentine's theme, and recipient-name-position utility class for safe-area-aware bottom positioning above the footer.",
+  "frontend/tailwind.config.js": "Tailwind configuration with extended border radius values (xl, 2xl, 3xl) to support the romantic rounded aesthetic of the Valentine's page.",
+  "frontend/index.html": "HTML entry point with viewport-fit=cover meta tag and document title \"For my Habibii\" for the Valentine's page."
+}

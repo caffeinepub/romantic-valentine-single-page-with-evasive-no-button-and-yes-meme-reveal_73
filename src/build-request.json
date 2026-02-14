@@ -1,0 +1,39 @@
+{
+  "kind": "build_request",
+  "title": "Update the Yes success message to include love and late-wish apology",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-9",
+      "text": "Update the post-acceptance (\"Yes\") success view so that it still shows the existing meme image and the heading text \"Good choice\", and additionally displays the message \"I love you\" and \"Sorry for wishing you late.\" in English as part of the success content.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "When she clicks Yes, show her a meme image telling her \"Good choice and also says I love you and sorry for wishing you late. The page should be themed romantically\""
+        ]
+      },
+      "acceptanceCriteria": [
+        "After clicking the \"Yes\" button, the success view continues to render the existing image at /assets/generated/valentine-meme-good-choice.dim_1200x1200.png.",
+        "The success view displays the text \"Good choice\" plus both additional lines: \"I love you\" and \"Sorry for wishing you late.\" (all in English).",
+        "The added text is clearly readable on both iPhone Safari and iPad Chrome without overlapping the footer or being clipped by safe-area insets."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify files under frontend/src/components/ui or any other paths listed as immutable in SYSTEM_CONTEXT.",
+    "Keep the app as a single-page flow; do not add navigation or additional routes.",
+    "Continue to serve the meme image as a static frontend asset (do not route image delivery through the backend)."
+  ],
+  "nonGoals": [
+    "Creating or integrating a new backend feature (the backend canister should remain unchanged).",
+    "Changing the existing evasive \"No\" button behavior.",
+    "Changing the HTML document title (it should remain \"For my Habibii\")."
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

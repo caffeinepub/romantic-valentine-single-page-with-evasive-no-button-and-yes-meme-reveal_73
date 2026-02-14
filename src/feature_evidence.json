@@ -1,0 +1,23 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-update-the-post-acceptance-yes-success-view-so-that-it-still-shows-the-existing-meme-image-and-the-heading-text-good-choice-and-additionally-displays-the-message-i-love-you-and-sorry-for-wishing-you-late-in-english-as-part-of-the-success-content",
+      "featureTitle": "Update the post-acceptance (\"Yes\") success view so that it still shows the existing meme image and the heading text \"Good choice\", and additionally displays the message \"I love you\" and \"Sorry for wishing you late.\" in English as part of the success content.",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-9"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

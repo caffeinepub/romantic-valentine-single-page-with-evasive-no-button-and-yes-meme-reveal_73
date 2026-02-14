@@ -1,0 +1,14 @@
+{
+  "backend/main.mo": "Minimal Motoko canister with an empty actor.",
+  "feature_evidence.json": "Feature evidence report describing a UI update to display additional success messages in frontend/src/App.tsx.",
+  "frontend-file-summaries.txt": "Prewritten summaries of key frontend files including App.tsx, index.css, tailwind config, and HTML entry point.",
+  "frontend/index.css": "Tailwind base styles defining numerous OKLCH variables, dark mode variants, and global background/foreground styling.",
+  "frontend/index.html": "HTML entry point with viewport-fit settings and script loading the React main entry.",
+  "frontend/src/App.tsx": "React app with a Yes/No interaction where the No button evades touch, and acceptance triggers a romantic success view.",
+  "frontend/src/hooks/useActor.ts": "Hook that creates and caches an authenticated or anonymous actor, invalidating dependent react-query queries on change.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Internet Identity context and provider managing auth client creation, login state, and identity persistence.",
+  "frontend/src/index.css": "Global styles including romantic color palette, safe-area inset variables, iOS Safari viewport fixes, and font settings.",
+  "frontend/src/main.tsx": "React entry point mounting App with InternetIdentityProvider and react-query client.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending colors, border radius, animations, and including extra plugins.",
+  "project_state.json": "Describes the current state of a single‑page Valentine web app, including features like an evasive No button, a Yes‑click success view, and romantic styling. Lists existing requirements, architectural notes, and compatibility goals for iPad Chrome and iPhone Safari."
+}

@@ -1,0 +1,23 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Update Yes success view copy to include love + late-wish apology",
+  "requirements": [
+    {
+      "id": "REQ-9",
+      "summary": "Enhance the post-acceptance (Yes) success view by keeping the existing meme image and “Good choice” heading while adding the lines “I love you” and “Sorry for wishing you late.” with safe-area/footing-safe layout on iPhone/iPad.",
+      "acceptanceCriteria": [
+        "After clicking the \"Yes\" button, the success view continues to render the existing image at /assets/generated/valentine-meme-good-choice.dim_1200x1200.png.",
+        "The success view displays the text \"Good choice\" plus both additional lines: \"I love you\" and \"Sorry for wishing you late.\" (all in English).",
+        "The added text is clearly readable on both iPhone Safari and iPad Chrome without overlapping the footer or being clipped by safe-area insets."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Update the accepted/success render branch to: (1) add two readable text lines \"I love you\" and \"Sorry for wishing you late.\" as part of the success content while keeping the existing \"Good choice\" heading and the static meme image src \"/assets/generated/valentine-meme-good-choice.dim_1200x1200.png\" unchanged; (2) adjust the success view layout so the extra content remains readable on iPhone/iPad by preventing overlap with the footer and respecting safe-area insets (e.g., moving the footer into normal flex flow with mt-auto and/or adding sufficient bottom padding/scroll within the success container)."
+        }
+      ]
+    }
+  ]
+}
